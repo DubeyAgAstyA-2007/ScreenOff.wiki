@@ -17,8 +17,9 @@ The SudoVDA driver is missing. Install it from Settings > Virtual display driver
 
 ## The controller combo does nothing
 
-Open Settings > Controller > **Change** and press your buttons. If nothing lights up, ScreenOff cannot see the
-controller: report it with the [controller form](https://github.com/DubeyAgAstyA-2007/ScreenOff/issues/new?template=2-controller_problem.yml).
+- Make sure the controller is connected **directly to the PC**. The controller shortcut does **not** work with a controller used through Steam Link.
+- At the desktop, Steam may turn the controller into a mouse so the combo does nothing. Open **Steam > Settings > Controller > Desktop Layout** and add a chord that presses your keyboard shortcut.
+- Open Settings > Controller > **Change** and press your buttons. If nothing lights up on a directly connected controller, ScreenOff cannot see it: report it with the [controller form](https://github.com/DubeyAgAstyA-2007/ScreenOff/issues/new?template=2-controller_problem.yml).
 
 ## "The shortcut is already used"
 
