@@ -11,6 +11,11 @@
 ScreenOff checks every second and switches the panel off again after Win+P, the lid, sleep or a driver reset.
 If it keeps coming back, check that the driver shows as installed in Settings > Virtual display driver.
 
+## The screen turns off or on when you did not ask
+
+Look at the **Automation** page: a listed app or game, Remote Play starting or stopping, and the **Timers** can all
+change the screen. Turn off the switch you do not want. Timer switches are off again after a restart.
+
 ## Only a black cover, not a real screen-off
 
 The SudoVDA driver is missing. Install it from Settings > Virtual display driver.
